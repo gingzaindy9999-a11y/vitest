@@ -58,7 +58,7 @@
     "magic-string": "^0.30.21",
     "pathe": "^2.0.3",
     "premove": "^4.0.0",
-    "rollup": "^4.57.0",
+    "rollup": "^4.59.0",
     "rollup-plugin-dts": "^6.3.0",
     "rollup-plugin-license": "^3.6.0",
     "tinyglobby": "catalog:",
@@ -66,7 +66,7 @@
     "typescript": "^5.9.3",
     "unplugin-isolated-decl": "^0.15.7",
     "unplugin-oxc": "^0.5.7",
-    "vite": "7.1.5",
+    "vite": "8.0.3",
     "vitest": "workspace:*",
     "zx": "^8.8.5"
   }
